@@ -1,24 +1,31 @@
-# Blog Website Design 🎨📝
+# Nexron Blog Website Design
 
-Welcome to the **Blog Website Design** repository! This project showcases a multi-page website concept, created using **Figma**, ideal for personal or professional blogging platforms. The design focuses on **user experience, readability, and responsiveness**, with sections that are easy to navigate and visually engaging.
+A multi-page blog website design made in Figma. It suits blogs about competitive intelligence, healthcare or technology.
 
-## 🌟 Project Overview
+## Pages
 
-This design is structured to accommodate blogs focusing on competitive intelligence, healthcare insights, or technology topics. It can serve as a **prototype** or **inspiration** for developers and designers building similar projects.
+| Page | File |
+|---|---|
+| Home | [Home Page.pdf](Home%20Page.pdf) |
+| Blog | [Blog Page.pdf](Blog%20Page.pdf) |
+| Blog article | [Blog main heading.pdf](Blog%20main%20heading.pdf) |
+| About Us | [About Us.pdf](About%20Us.pdf) |
+| Contact Us | [Contact Us.pdf](Contact%20Us.pdf) |
 
-### 📄 Included Pages:
-- **Home Page**: The main landing page to introduce the blog.
-- **Blog Page**: Displays recent posts with headings, summaries, and navigation options.
-- **About Us**: Introduces the team, mission, and purpose behind the blog.
-- **Contact Us**: Provides users with an easy way to get in touch via forms or contact details.
+Click a file to view the page on GitHub.
 
----
+## Design goals
 
-## 🚀 Features
+- Clear navigation and easy reading
+- Consistent branding across every page
+- Visible calls to action
 
-- **Modern UX/UI patterns** for a smooth user experience.
-- **Responsive design elements** suitable for all screen sizes.
-- **Professional branding** that can be easily customized.
-- **Call-to-action components** to encourage user engagement.
+This repository contains the design only. There is no website code yet.
 
----
+## Built with
+
+Figma
+
+## Author
+
+[Jawad Ur Rehman](https://github.com/jawadurrehman48)
